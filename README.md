@@ -29,7 +29,7 @@ I build production software and ML systems — from end-to-end autonomous drivin
 
 ### [Cross-City SSL Generalization for Autonomous Driving](https://github.com/hurryingauto3/navsim-ssl-city-generalization) — M.S. Thesis, 2026
 End-to-end trajectory planning via self-supervised vision foundation models. Shows that cross-city generalization failure in NAVSIM is a **representation problem, not a planning-architecture problem** — SSL backbones reduce L2 transfer-ratio inflation by roughly **10×** over supervised ResNet baselines, with no in-distribution loss when paired with generative planners. Companion paper submitted (Naeinian, Hamza, Zhu, Choromanska, 2026).
-*Advisor: Prof. Anna Choromanska · Committee: Profs. Chinmay Hegde, David Fouhey*
+*Advisor: Prof. Anna Choromanska · Committee: Profs. Luddovic Rhigetti, David Fouhey*
 **Stack:** PyTorch, NAVSIM, DiffusionDrive, TransFuser, DINOv2, I-JEPA, MAE
 
 ### [AgriYield — Cloud-Native MLOps Platform](https://github.com/hurryingauto3/AgriYield)
