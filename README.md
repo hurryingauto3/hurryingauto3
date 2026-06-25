@@ -60,6 +60,10 @@ Cross-platform playlist sync between Spotify and YouTube Music.
 VS Code / VSCodium extension that syncs AI chat history across IDEs and machines.
 **Stack:** TypeScript, VS Code Extension API
 
+### [container-mb](https://github.com/hurryingauto3/container-mb)
+Apple container runtime menubar UI serving as a lightweight container monitoring tool replacing Docker Destop
+**Stack:** Swift
+
 ---
 
 <sub>Based in New York · Open to full-time SWE / ML / Research roles starting May 2026.</sub>
