@@ -16,7 +16,7 @@
   <a href="https://github.com/hurryingauto3" target="_blank"></a>
   <a href="https://aliihamza.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=react&logoColor=white" />
-    </a>
+</a>
 </p>
 
 
